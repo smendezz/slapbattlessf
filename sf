@@ -1,0 +1,29 @@
+local args = {
+	"AddSword",
+	"Firebrand"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args)) local args = {
+	"AddSword",
+	"Windforce"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args)) local args = {
+	"AddSword",
+	"Darkheart"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args)) local args = {
+	"AddSword",
+	"Venomshank"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args)) local args = {
+	"AddSword",
+	"Illumina"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args)) local args = {
+	"AddSword",
+	"Ice Dagger"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args)) local args = {
+	"AddSword",
+	"Ghostwalker"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("swordevent"):FireServer(unpack(args))
